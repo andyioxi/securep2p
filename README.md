@@ -1,0 +1,4 @@
+-> Change Contract Addresses 
+-> Change TG ID's
+-> Change Api's (GoldRush Crypto Api For Fetching Multiple Tokens)  
+-> Customize the Code based on Requirements
